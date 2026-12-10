@@ -1,0 +1,2 @@
+-- Additional policies can be added here as the persistence model evolves.
+-- Do not allow browsers to declare winners or write authoritative match scores.
